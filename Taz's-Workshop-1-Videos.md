@@ -1,8 +1,8 @@
-# 1. Browser dev tools:
+# 1. Browser dev tools
 - 21 minutes, 
 - Show the "Inspect" tool on the browser and its tabs
 
-# 2. Github:
+# 2. Github
 - 10 minutes
 - Documentation in the "Wiki" tab
 - Manage tasks in the "Projects" tab
@@ -10,7 +10,7 @@
 - Github pages for hosting static site in "Settings" tab
 - Get good profile picture :)))
 
-# 3. Bash:
+# 3. Bash
 - 16 minutes
 - ls
 - touch
@@ -21,14 +21,14 @@
 - mkdir
 - zipping with gzip/tar and unzipping with gunzip
 
-# 4. Client - server - database:
+# 4. Clients - Servers - Databases
 - 15 minutes
 - Diagrams of simple system design
 - Centralized infrastructure
 - Decentralized architecture
 - SQLite <> PostgreSQL/MySQL
 
-# 5. Git:
+# 5. Git
 - 12 minutes
 - git init (initialize git in an empty folder/new project)
 - git clone (remote repository)

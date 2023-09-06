@@ -2,8 +2,8 @@
 
 ## Install Extensions
 
-- Prettier
-- Eslint
+- "Prettier - Code formatter" by Prettier
+- "ESLint" by Microsoft
 
 # Run servers
 

@@ -1,3 +1,10 @@
+# Using VS Code
+
+## Install Extensions
+
+- Prettier
+- Eslint
+
 # Run servers
 
 ## Run back-end

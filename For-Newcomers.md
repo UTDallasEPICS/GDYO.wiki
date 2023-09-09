@@ -36,4 +36,4 @@ Assuming currently at root directory:
 
 # What's next?
 
-You can read more about the tech stack and explanations inside Wiki docs named [Overview].
+You can read more about the tech stack and explanations inside Wiki docs named `[Overview]`.

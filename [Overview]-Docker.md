@@ -40,6 +40,10 @@ volumes:
   postgres-volume:
 ```
 
+There are a lot of `images` (or packaged services) out there on Docker. Do you know that you can create and publish one yourself using `Dockerfile`?
+
+But that is something unnecessary for now and you might want to explore more in your free time :)))
+
 ## 2. Create your container
 
 You can do so by simply running `docker-compose up` or making your Docker container run in the background with `docker-compose up -d`

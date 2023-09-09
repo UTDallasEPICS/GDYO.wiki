@@ -11,6 +11,7 @@
 
 - "Prettier - Code formatter" by Prettier
 - "ESLint" by Microsoft
+- "Prisma" by Prisma
 
 # Run servers
 

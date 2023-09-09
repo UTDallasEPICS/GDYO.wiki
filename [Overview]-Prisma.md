@@ -9,7 +9,7 @@ Prisma is an ORM
 
 With Prisma, you can write schemas and models easily without touching SQL (unless you want to customize your database migrations)
 
-Prisma auto-generates SQL migrations from your defined schemas for you
+Prisma auto-generates SQL migrations from your defined schemas for you. Migrations are simply SQL files that create/alter tables to look like your schemas. These migration files are stored in `/prisma/migrations` and act as the source of truth for all coders in your project
 
 Prisma also generates types (as in Typescript) and CRUD functions on the models for you to use directly in the Javascript/Typescript code
 

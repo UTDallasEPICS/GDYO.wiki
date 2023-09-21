@@ -20,8 +20,7 @@ https://docs.expo.dev/build-reference/simulators/
 https://expo.dev/
 
 ## Extra Read
-- https://docs.expo.dev/workflow/customizing/#adding-custom-native-code-with-development-
-builds
+- https://docs.expo.dev/workflow/customizing/#adding-custom-native-code-with-development-builds
 - https://docs.expo.dev/config-plugins/introduction/
   - Adding new config plugins requires rebuilding the dev client build
 

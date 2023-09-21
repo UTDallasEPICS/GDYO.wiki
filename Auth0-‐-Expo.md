@@ -27,3 +27,4 @@ https://expo.dev/
 # Auth0
 - https://github.com/expo/examples/tree/master/with-auth0
 - https://auth0.com/docs/quickstart/native/react-native-expo/interactive
+  - This SDK is not compatible with "Expo Go" app. It is compatible only with Custom Dev Client and EAS builds.

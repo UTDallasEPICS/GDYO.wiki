@@ -1,8 +1,3 @@
-# Auth0
-- https://github.com/expo/examples/tree/master/with-auth0
-- https://auth0.com/docs/quickstart/native/react-native-expo/interactive
-  - This SDK is not compatible with "Expo Go" app. It is compatible only with Custom Dev Client and EAS builds
-
 # Download Emulator/Simulator
 
 ## Android
@@ -28,3 +23,12 @@ https://expo.dev/
 - https://docs.expo.dev/workflow/customizing/#adding-custom-native-code-with-development-builds
 - https://docs.expo.dev/config-plugins/introduction/
   - Adding new config plugins requires rebuilding the dev client build
+
+# Debug Expo
+
+https://docs.expo.dev/debugging/tools/
+
+# Auth0
+- https://github.com/expo/examples/tree/master/with-auth0
+- https://auth0.com/docs/quickstart/native/react-native-expo/interactive
+  - This SDK is not compatible with "Expo Go" app. It is compatible only with Custom Dev Client and EAS builds

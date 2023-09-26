@@ -8,7 +8,9 @@
 
 <img width="1662" alt="Screenshot 2023-09-25 at 9 58 36 PM" src="https://github.com/UTDallasEPICS/GDYO/assets/55064969/8dbe94bc-ef57-4562-98d3-ac4f064a33b6">
 
-# Pull an existing development build from the cloud for emulator/simulator
+# Use existing build
+
+To pull an existing development build from the cloud for emulator/simulator, you can run:
 
 `eas build:run -p ios`
 

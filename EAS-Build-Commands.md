@@ -25,3 +25,9 @@ Then, you choose the right build that you want to download on your emulator/simu
 To create a fresh build, follow the instructions on this page for the correct device or simulator:
 
 https://docs.expo.dev/develop/development-builds/create-a-build/
+
+# Create a fresh local build
+
+A local build is built right on your computer, not EAS cloud.
+
+https://docs.expo.dev/guides/local-app-development/

@@ -1,0 +1,25 @@
+# Link to an existing Expo project
+
+`expo init --id=<project_id>`
+
+- To find the project id, go to your organization or personal space.
+
+- Then, look for the right project and copy the id.
+
+<img width="1662" alt="Screenshot 2023-09-25 at 9 58 36 PM" src="https://github.com/UTDallasEPICS/GDYO/assets/55064969/8dbe94bc-ef57-4562-98d3-ac4f064a33b6">
+
+# Pull an existing development build from the cloud for emulator/simulator
+
+`eas build:run -p ios`
+
+or 
+
+`eas build:run -p android`
+
+Then, you choose the right build that you want to download on your emulator/simulator.
+
+# Create a fresh build
+
+To create a fresh build, follow the instructions on this page for the correct device or simulator:
+
+https://docs.expo.dev/develop/development-builds/create-a-build/

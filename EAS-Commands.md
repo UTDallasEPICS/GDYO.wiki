@@ -32,6 +32,6 @@ A local build is built right on your computer, not EAS cloud.
 
 https://docs.expo.dev/guides/local-app-development/
 
-# EAS Update
+# EAS update
 
 https://docs.expo.dev/eas-update/how-it-works/

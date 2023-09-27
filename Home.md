@@ -50,12 +50,16 @@ Welcome to the GDYO wiki!
 
 ## Calendar
 
+**Should see if it's possible to integrate with Google Calendar API**
+
 - API to fetch all events in a month
 - API to add new event
 - API to read csv file and parse event data
 - API to export csv file of all event data
 
 ## Event-based
+
+**Should see if it's possible to integrate with Google Calendar API**
 
 - API to fetch upcoming events (maybe 10 events ahead): Implement pagination
 - API to edit an event

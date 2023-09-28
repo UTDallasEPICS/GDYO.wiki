@@ -1,6 +1,6 @@
 Welcome to the GDYO wiki!
 
-Read the doc for newcomers https://github.com/UTDallasEPICS/GDYO/wiki/For-Newcomers
+Read the doc for newcomers [here](https://github.com/UTDallasEPICS/GDYO/wiki/For-Newcomers)
 
 # Front-end
 

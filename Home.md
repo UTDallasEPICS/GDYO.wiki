@@ -1,5 +1,7 @@
 Welcome to the GDYO wiki!
 
+Read the doc for newcomers https://github.com/UTDallasEPICS/GDYO/wiki/For-Newcomers
+
 # Front-end
 
 ## Authentication

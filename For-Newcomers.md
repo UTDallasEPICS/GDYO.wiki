@@ -21,7 +21,6 @@ Assuming currently at root directory:
 1. `cd ./server`
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
 3. `npm run dev`: Run the server in development mode
-4. Copy/Remember the auto-generated `ngrok url`
 
 ## Run front-end (mobile app)
 

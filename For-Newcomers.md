@@ -27,8 +27,7 @@ Assuming currently at root directory:
 Assuming currently at root directory:
 1. `cd ./client`
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
-3. Paste/Fill the `ngrok url` into the value for `EXPO_PUBLIC_API_URL`
-4. Run the right build strategy (EAS build or Local build) to see the app. See [the doc](https://github.com/UTDallasEPICS/GDYO/wiki/EAS-Build-vs.-Local-Build) for more information.
+3. Run the right build strategy (EAS build or Local build) to see the app. See [the doc](https://github.com/UTDallasEPICS/GDYO/wiki/EAS-Build-vs.-Local-Build) for more information.
 
 # What's next?
 

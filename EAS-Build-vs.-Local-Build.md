@@ -2,7 +2,9 @@
 
 ## Link to an existing Expo project
 
-`expo init --id=<project_id>`
+Prerequisite: `eas-cli` npm package
+
+`npx eas init --id=<project_id>`
 
 - To find the project id, go to your organization or personal space.
 

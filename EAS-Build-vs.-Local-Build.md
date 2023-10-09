@@ -3,6 +3,10 @@
 ## Link to an existing Expo project
 
 Prerequisite: `eas-cli` npm package
+```
+cd ./client
+npm i -D eas-cli
+```
 
 `npx eas init --id=<project_id>`
 

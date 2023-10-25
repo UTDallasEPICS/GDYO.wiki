@@ -16,6 +16,9 @@ https://docs.expo.dev/build-reference/apk/
 ## IOS
 https://docs.expo.dev/build-reference/simulators/
 
+## Local Build
+https://docs.expo.dev/guides/local-app-development/
+
 ## Expo Monitor Builds
 https://expo.dev/
 

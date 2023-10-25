@@ -16,11 +16,11 @@ https://docs.expo.dev/build-reference/apk/
 ## IOS
 https://docs.expo.dev/build-reference/simulators/
 
-## Local Build
-https://docs.expo.dev/guides/local-app-development/
-
-## Expo Monitor Builds
+## Expo Monitor Online Builds
 https://expo.dev/
+
+## Local Build On Computer
+https://docs.expo.dev/guides/local-app-development/
 
 ## Extra Read
 - https://docs.expo.dev/workflow/customizing/#adding-custom-native-code-with-development-builds

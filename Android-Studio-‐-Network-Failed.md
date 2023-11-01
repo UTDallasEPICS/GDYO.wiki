@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/44579098/network-request-failed-android

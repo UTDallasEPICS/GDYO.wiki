@@ -26,6 +26,8 @@ To create a fresh build, follow the instructions on this page for the correct de
 
 https://docs.expo.dev/develop/development-builds/create-a-build/
 
+**NOTE:** Use the right build profile in `eas.json` file. There are two main profiles our team uses. The first one is `development` for any platform except the IOS Simulator. The second one is `ios-simulator` which is specifically for the IOS Simulator.
+
 ## 3. Use existing build
 
 To pull an existing development build from the cloud for emulator/simulator, you can run:

@@ -1,4 +1,20 @@
-# EAS Build
+# What is Development Build?
+
+You can read more here: https://docs.expo.dev/develop/development-builds/introduction/
+
+To run an Expo project, you need to use an environment app called Expo Go. It can be downloaded on both IOS and Android devices.
+
+Expo Go does not support custom native code (either on IOS or Android environments). However, some packages mess with the native code. Sometimes after you install a package, you will see errors when running the project even though you've not changed any code yet. That's when you know the package uses custom native code.
+
+To use custom native code and varied packages, you need a custom Expo Go environment called Development Build. Development Build has two different flows: EAS Build Flow vs Local Build Flow.
+
+With EAS Build, you can create a custom Expo Go environment directly on EAS Cloud and share the environment with your team.
+
+With Local Build, you can create a custom Expo Go environment directly on your computer but cannot share it with your team.
+
+See below for more details about each flow.
+
+# EAS Build Flow
 
 ## 1. Link to an existing Expo project
 
@@ -44,7 +60,7 @@ Then, you choose the right build that you want to download on your emulator/simu
 
 https://docs.expo.dev/eas-update/how-it-works/
 
-# Local Build
+# Local Build Flow
 
 ## Create a fresh local build
 
@@ -52,4 +68,12 @@ A local build is built right on your computer, not EAS cloud.
 
 https://docs.expo.dev/guides/local-app-development/
 
+# Which one to use: EAS Build or Local Build?
 
+Honestly, it depends on your team's taste. 
+
+EAS Build helps unify Expo builds across the whole team. In other words, one person on the team can push a build based on a certain Git commit to EAS Cloud. Then, anyone on the team can just pull that build to their local machines and run it. The drawback is that when pushing the build, it takes around 8-10 minutes to finish since the default plan on EAS Cloud is Free Plan.
+
+Local Build uses the local machine processing power to build the app. A person can build the mobile app (both IOS and Android profiles) directly on the local computer. It will take only around 4-5 minutes to finish. However, the completed build cannot be shared with anyone else, which can be inconvenient.
+
+**Suggestion**: You might want to use both. Build locally to test new packages fast. Then, after the Git commit/feature is settled, make a build on EAS Cloud so your teammates can also use it.

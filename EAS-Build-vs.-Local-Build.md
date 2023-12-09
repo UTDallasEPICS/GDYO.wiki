@@ -1,4 +1,4 @@
-# EAS
+# EAS Build
 
 ## Link to an existing Expo project
 

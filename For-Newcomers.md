@@ -20,7 +20,9 @@
 Assuming currently at root directory:
 1. `cd ./server`
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
-3. `npm run dev`: Run the server in development mode
+3. 'docker compose up -d'
+4. 'npx prisma migrate dev'
+5. `npm run dev`: Run the server in development mode (requires ngrok setup)
 
 ## Run front-end (mobile app)
 
@@ -28,6 +30,11 @@ Assuming currently at root directory:
 1. `cd ./client`
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
 3. Run the right build strategy (EAS build or Local build) to see the app. See [the doc](https://github.com/UTDallasEPICS/GDYO/wiki/EAS-Build-vs.-Local-Build) for more information.
+
+## Alternative
+if you have trouble doing the above (after doing npm install in both client/server):
+`npm run dev` in ./server instead
+'npx expo start --tunnel': use the Expo Go IOS/Android app in order to load the app. Make sure you switch to Expo Go by pressing the key 'S' in the console and then manually typing in the `exp://` URL because the QR code scanner may not work.
 
 # What's next?
 

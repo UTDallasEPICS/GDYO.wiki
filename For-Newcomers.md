@@ -31,7 +31,7 @@ Assuming currently at root directory:
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
 3. Run the right build strategy (EAS build or Local build) to see the app. See [the doc](https://github.com/UTDallasEPICS/GDYO/wiki/EAS-Build-vs.-Local-Build) for more information.
 
-## Alternative method
+## Alternative method (*Some SDKs/packages may be incompatible with Expo Go)
 if you have trouble running the client and server (after doing npm install in both client/server and the prisma and docker commands in server):
 1. `npm run dev` in ./server instead
 2. `npx expo start --tunnel` in ./client: use the Expo Go IOS/Android app in order to load the app.  

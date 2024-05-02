@@ -20,8 +20,8 @@
 Assuming currently at root directory:
 1. `cd ./server`
 2. `npm install`: Install dependencies (`postinstall` script will automatically run after this and initialize all default environment variables)
-3. 'docker compose up -d'
-4. 'npx prisma migrate dev'
+3. 'docker compose up -d' (Run once for setup)
+4. 'npx prisma migrate dev' (Run once for setup)
 5. `npm run dev`: Run the server in development mode (requires ngrok setup)
 
 ## Run front-end (mobile app)
